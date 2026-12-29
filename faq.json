@@ -1,0 +1,51 @@
+
+[
+  {
+    "question": "What are the college working hours?",
+    "answer": "The college working hours are 9 AM to 4 PM, Monday to Friday."
+  },
+  {
+    "question": "How can I apply for admission?",
+    "answer": "You can apply for admission through the college admission office or its official website."
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "Commonly required documents include your 10th and 12th mark sheets, transfer certificate, ID proof and passport-size photographs. Confirm the exact requirements with the admission office."
+  },
+  {
+    "question": "Does the college provide hostel facilities?",
+    "answer": "Please contact the college administration to confirm hostel availability and fees."
+  },
+  {
+    "question": "How can I pay my college fees?",
+    "answer": "You can check the available fee payment methods with the college accounts office."
+  },
+  {
+    "question": "When will the semester examinations begin?",
+    "answer": "Semester examination dates are announced through the official academic calendar."
+  },
+  {
+    "question": "How can I contact the college?",
+    "answer": "You can contact the college through its official website or administrative office."
+  },
+  {
+    "question": "Does the college provide transportation?",
+    "answer": "Please contact the college transport department for available routes and transportation fees."
+  },
+  {
+    "question": "Is there a library in the college?",
+    "answer": "Please check with the college administration for library facilities and operating hours."
+  },
+  {
+    "question": "How can I get my student ID card?",
+    "answer": "Contact the college administration or student affairs office to request your student ID card."
+  },
+  {
+    "question": "Are scholarships available?",
+    "answer": "Scholarship availability and eligibility depend on the applicable scholarship schemes. Contact the college scholarship office for details."
+  },
+  {
+    "question": "How can I get my course syllabus?",
+    "answer": "You can request your course syllabus from your department or check the official academic portal."
+  }
+]
